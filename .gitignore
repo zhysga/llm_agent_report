@@ -1,0 +1,42 @@
+# 敏感配置文件
+.env
+.env.local
+config.ini
+secrets.json
+
+# 日志文件
+logs/
+*.log
+data_log.log
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 个人数据
+data/
+storage/
+mongo_*/
+result/
+
+# 备份文件
+*_backup*
+*_bak*
+*_copy*
+*_副本*
+
+# 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# 虚拟环境
+venv/
+env/
+.venv/ 
